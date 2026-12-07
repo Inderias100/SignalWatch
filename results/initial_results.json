@@ -1,0 +1,56 @@
+{
+    "model": "SignalWatch",
+    "experiment": "Initial configuration",
+    "number_of_clusters": 5,
+    "pca_variance_target": 0.95,
+    "alpha": 0.5,
+    "random_state": 42,
+    "threshold_percentile": 99.9,
+    "validation_precision": 0.8721122112211221,
+    "validation_recall": 0.6053837342497136,
+    "validation_f1": 0.7146720757268424,
+    "training_time_seconds": 1.3585803000023589,
+    "calibration_time_seconds": 0.5777778000046965,
+    "cluster_statistics": {
+        "1": {
+            "training_observations": 110892,
+            "pca_components": 3,
+            "explained_variance": 0.9550204277038574,
+            "reconstruction_scale": 0.2512877285480499,
+            "distance_scale": 5.287245273590088,
+            "anomaly_threshold": 13.094514846801758
+        },
+        "2": {
+            "training_observations": 180215,
+            "pca_components": 7,
+            "explained_variance": 0.9552133679389954,
+            "reconstruction_scale": 0.02736121602356434,
+            "distance_scale": 3.6859402656555176,
+            "anomaly_threshold": 2.3622026443481445
+        },
+        "3": {
+            "training_observations": 117770,
+            "pca_components": 8,
+            "explained_variance": 0.9535830616950989,
+            "reconstruction_scale": 0.023055680096149445,
+            "distance_scale": 3.2379345893859863,
+            "anomaly_threshold": 2.7309985160827637
+        },
+        "4": {
+            "training_observations": 134016,
+            "pca_components": 8,
+            "explained_variance": 0.9555546045303345,
+            "reconstruction_scale": 0.02533649280667305,
+            "distance_scale": 3.414370536804199,
+            "anomaly_threshold": 3.0702614784240723
+        },
+        "5": {
+            "training_observations": 188617,
+            "pca_components": 7,
+            "explained_variance": 0.9529668688774109,
+            "reconstruction_scale": 0.029398513957858086,
+            "distance_scale": 3.734602212905884,
+            "anomaly_threshold": 2.36041259765625
+        }
+    }
+}

@@ -1,0 +1,111 @@
+{
+    "model": "SignalWatch",
+    "selection_metric": "Validation F1-score",
+    "random_state": 42,
+    "total_experiments": 420,
+    "optimization_time_seconds": 20.18089219999092,
+    "search_space": {
+        "clusters": [
+            3,
+            5,
+            7,
+            10
+        ],
+        "pca_variance": [
+            0.9,
+            0.95,
+            0.99
+        ],
+        "alpha": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1
+        ],
+        "threshold_percentiles": [
+            99,
+            99.5,
+            99.7,
+            99.8,
+            99.9,
+            99.95,
+            99.99
+        ]
+    },
+    "best_configuration": {
+        "experiment_id": 213,
+        "n_clusters": 7,
+        "pca_variance": 0.9,
+        "alpha": 0,
+        "threshold_percentile": 99.7,
+        "clustering_time_seconds": 0.32724790000065695,
+        "local_training_time_seconds": 0.9581943999946816,
+        "precision": 0.9097311139564661,
+        "recall": 0.8138602520045819,
+        "f1": 0.8591293833131802,
+        "false_positive_rate": 0.0006436269519927329,
+        "true_positives": 1421,
+        "false_positives": 141,
+        "false_negatives": 325,
+        "true_negatives": 218930
+    },
+    "cluster_statistics": {
+        "1": {
+            "training_observations": 142903,
+            "pca_components": 6,
+            "explained_variance": 0.928818941116333,
+            "reconstruction_scale": 0.03448311239480972,
+            "distance_scale": 3.2407445907592773,
+            "threshold": 1.3274801969528198
+        },
+        "2": {
+            "training_observations": 80111,
+            "pca_components": 5,
+            "explained_variance": 0.901101291179657,
+            "reconstruction_scale": 0.04104917496442795,
+            "distance_scale": 2.782588481903076,
+            "threshold": 4.396354675292969
+        },
+        "3": {
+            "training_observations": 120837,
+            "pca_components": 6,
+            "explained_variance": 0.9179711937904358,
+            "reconstruction_scale": 0.04066390171647072,
+            "distance_scale": 3.09649658203125,
+            "threshold": 1.6101821660995483
+        },
+        "4": {
+            "training_observations": 86962,
+            "pca_components": 6,
+            "explained_variance": 0.9142020344734192,
+            "reconstruction_scale": 0.03413985297083855,
+            "distance_scale": 2.8622641563415527,
+            "threshold": 1.6082018613815308
+        },
+        "5": {
+            "training_observations": 127338,
+            "pca_components": 6,
+            "explained_variance": 0.9193794131278992,
+            "reconstruction_scale": 0.03838799521327019,
+            "distance_scale": 3.172435760498047,
+            "threshold": 1.275505542755127
+        },
+        "6": {
+            "training_observations": 66187,
+            "pca_components": 1,
+            "explained_variance": 0.9048266410827637,
+            "reconstruction_scale": 0.5455464124679565,
+            "distance_scale": 3.866067886352539,
+            "threshold": 23.30055809020996
+        },
+        "7": {
+            "training_observations": 107172,
+            "pca_components": 6,
+            "explained_variance": 0.914794921875,
+            "reconstruction_scale": 0.03279752656817436,
+            "distance_scale": 2.931410789489746,
+            "threshold": 1.6394054889678955
+        }
+    }
+}

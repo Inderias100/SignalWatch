@@ -1,0 +1,21 @@
+{
+    "testing_observations": 515241,
+    "testing_anomalies": 4799,
+    "testing_normal_observations": 510442,
+    "testing_anomaly_events": 20,
+    "rare_normal_observations": 6132,
+    "evaluated_models": [
+        "Gaussian",
+        "Isolation_Forest",
+        "Global_PCA",
+        "SignalWatch-D",
+        "SignalWatch-R",
+        "SignalWatch-H"
+    ],
+    "thresholds_recalibrated": false,
+    "models_retrained": false,
+    "event_detection_definition": "At least one correctly detected observation within an official anomaly event",
+    "delay_definition": "First detected interval end minus official event start",
+    "explanation_selection": "Highest relative anomaly score among correctly detected observations within each event",
+    "evaluation_time_seconds": 52.56116350000957
+}
